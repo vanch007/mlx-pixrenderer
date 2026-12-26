@@ -1,0 +1,21 @@
+# Local outputs, caches, and upstream reference clone
+outputs/
+scratch/
+upstream/
+prompt_cache/
+*.mp4
+
+# Local project notes
+.ai_project.md
+.ai_memory.md
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.ruff_cache/
+.DS_Store

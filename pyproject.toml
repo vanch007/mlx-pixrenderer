@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mlx-pixrenderer"
+version = "0.1.0"
+description = "Pure Apple Silicon MLX port of Enderfga/PixRenderer (VAE-Free Streaming Generative Reference Rendering)"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+dependencies = [
+  "mlx>=0.24.0",
+  "numpy>=1.26",
+  "safetensors>=0.4",
+  "transformers>=4.45",
+  "sentencepiece>=0.2",
+  "ftfy>=6.1",
+  "regex>=2024.0",
+  "opencv-python-headless>=4.9",
+  "huggingface_hub>=0.25",
+]
+
+[project.scripts]
+mlx-pixrenderer = "mlx_pixrenderer.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["mlx_pixrenderer*"]
